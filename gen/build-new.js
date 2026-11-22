@@ -9,9 +9,10 @@ function parse(a,d,lang){
   if(!k){const core=norm(disp.replace(/\([^)]*\)/g,'')).replace(ART[lang],'');k=[core];const par=(disp.match(/\(([^)]*)\)/)||[])[1];if(par){const p=norm(par).replace(ART[lang],'');if(p&&!d.some(x=>ok([p],x)))k.push(p)}}
   return {a:disp,k}
 }
-const CAT={A:['Actualité 2025-2026','Current events 2025-2026'],S:['Sports','Sports'],V:['Varia','Trivia mix']};
+const CAT={A:['Actualité 2025-2026','Current events 2025-2026'],S:['Sports','Sports'],V:['Varia','Trivia mix'],P:['Politique et institutions','Politics and government']};
+const FILES=process.argv.slice(2).filter(x=>!x.startsWith('--'));
 const FR=[],EN=[],errs=[];
-for(const f of ['new-actu.txt','new-sport.txt','new-varia.txt'])for(const [i,l] of fs.readFileSync('gen/'+f,'utf8').split('\n').entries()){
+for(const f of (FILES.length?FILES:['new-actu.txt','new-sport.txt','new-varia.txt']))for(const [i,l] of fs.readFileSync('gen/'+f,'utf8').split('\n').entries()){
   if(!l.trim())continue;const p=l.split('|');if(p.length!==8){errs.push(f+':'+(i+1)+' champs='+p.length);continue}
   const [c,lvl,fq,fa,fd,eq,ea,ed]=p,lv=+lvl;
   for(const [q,a,d,lang,arr] of [[fq,fa,fd,'fr',FR],[eq,ea,ed,'en',EN]]){
@@ -29,7 +30,7 @@ if(errs.length){console.log(errs.join('\n'));process.exit(1)}
 const W={};W.window=W;vm.createContext(W);vm.runInContext(fs.readFileSync('culture.js','utf8')+';'+fs.readFileSync('culture-en.js','utf8'),W);
 const seenFR=new Set(W.CULTURE.map(q=>norm(q.q))),seenEN=new Set(W.CULTURE_EN.map(q=>norm(q.q)));
 const dupQ=FR.filter(q=>seenFR.has(norm(q.q))).length+EN.filter(q=>seenEN.has(norm(q.q))).length;if(dupQ){console.log('questions déjà présentes',dupQ);process.exit(1)}
-if(process.argv[2]==='--write'){
+if(process.argv.includes('--write')){
   const cu=[...W.CULTURE.filter(q=>!/^(Actualité 2025-2026|Varia)$/.test(q.c)||true),...FR],ce=[...W.CULTURE_EN,...EN];
   fs.writeFileSync('culture.js','// Culture générale : questions originales, niveaux 1 facile, 2 moyen, 3 difficile.\nwindow.CULTURE='+JSON.stringify(cu)+';\n');
   const en=fs.readFileSync('culture-en.js','utf8').replace(/window\.CULTURE_EN=\[[\s\S]*?\];\n/,()=>'window.CULTURE_EN='+JSON.stringify(ce)+';\n');
