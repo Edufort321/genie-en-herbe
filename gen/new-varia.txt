@@ -1,0 +1,96 @@
+V|1|Combien de côtés a un triangle?|3|4;5;6|How many sides does a triangle have?|3|4;5;6
+V|1|Combien de jours compte une année bissextile?|366|365;364;360|How many days are in a leap year?|366|365;364;360
+V|1|Combien de continents compte-t-on habituellement sur Terre?|7|5;6;8|How many continents are usually counted on Earth?|7|5;6;8
+V|1|Quel animal est surnommé le « roi de la jungle »?|Le lion {lion}|Le tigre;L'éléphant;Le gorille|Which animal is nicknamed the "king of the jungle"?|The lion|The tiger;The elephant;The gorilla
+V|1|De quelle couleur est une émeraude?|Verte {vert}|Rouge;Bleue;Violette|What colour is an emerald?|Green|Red;Blue;Purple
+V|1|Combien de pattes a un insecte?|6|8;4;10|How many legs does an insect have?|6|8;4;10
+V|1|Quel est le plus grand océan de la Terre?|L'océan Pacifique {pacifique}|L'océan Atlantique;L'océan Indien;L'océan Arctique|What is the largest ocean on Earth?|The Pacific Ocean {pacific}|The Atlantic Ocean;The Indian Ocean;The Arctic Ocean
+V|1|Combien y a-t-il de lettres dans l'alphabet français?|26|24;25;28|How many letters are in the English alphabet?|26|24;25;28
+V|1|Quel fruit sec obtient-on en faisant sécher un raisin?|Un raisin sec {raisin sec}|Un pruneau;Une datte;Une figue|What dried fruit do you get by drying a grape?|A raisin|A prune;A date;A fig
+V|1|Quel animal produit la laine la plus utilisée dans le monde?|Le mouton {mouton}|La chèvre;Le lapin;L'alpaga|Which animal produces most of the world's wool?|The sheep|The goat;The rabbit;The alpaca
+V|1|Combien de minutes y a-t-il dans une heure?|60|100;30;90|How many minutes are in an hour?|60|100;30;90
+V|1|Quelle planète habitons-nous?|La Terre {terre}|Mars;Vénus;Mercure|Which planet do we live on?|Earth|Mars;Venus;Mercury
+V|1|Quel instrument sert à mesurer la température?|Le thermomètre {thermometre}|Le baromètre;L'anémomètre;Le chronomètre|Which instrument measures temperature?|A thermometer|A barometer;An anemometer;A stopwatch
+V|1|Quel animal construit des toiles pour attraper ses proies?|L'araignée {araignee}|La fourmi;Le scarabée;La chenille|Which animal builds webs to catch its prey?|The spider|The ant;The beetle;The caterpillar
+V|1|Quelle saison commence vers le 21 décembre dans l'hémisphère Nord?|L'hiver {hiver}|L'automne;Le printemps;L'été|Which season begins around December 21 in the Northern Hemisphere?|Winter|Fall;Spring;Summer
+V|1|Quel est le contraire de « chaud »?|Froid {froid}|Tiède;Brûlant;Humide|What is the opposite of "hot"?|Cold|Warm;Burning;Humid
+V|2|Quel est l'animal terrestre le plus lent, qui passe sa vie suspendu aux arbres?|Le paresseux {paresseux}|La tortue;L'escargot;Le koala|Which slow mammal spends its life hanging from trees in South America?|The sloth|The turtle;The snail;The koala
+V|2|Quel animal marin n'a ni cerveau ni cœur?|La méduse {meduse}|Le requin;Le dauphin;Le crabe|Which sea creature has neither a brain nor a heart?|The jellyfish|The shark;The dolphin;The crab
+V|2|Quel oiseau est capable de voler à reculons?|Le colibri {colibri,oiseau mouche}|Le moineau;Le pic-bois;L'hirondelle|Which bird can fly backward?|The hummingbird|The sparrow;The woodpecker;The swallow
+V|2|Quel mammifère est le seul capable de vraiment voler?|La chauve-souris {chauve souris}|L'écureuil volant;Le colugo;Le phalanger|Which mammal is the only one truly able to fly?|The bat|The flying squirrel;The colugo;The sugar glider
+V|2|Quel animal est le symbole de la WWF, l'organisme de protection de la nature?|Le panda géant {panda}|Le tigre;L'ours polaire;Le gorille|Which animal is the symbol of the WWF conservation group?|The giant panda {panda}|The tiger;The polar bear;The gorilla
+V|2|Quel animal dort debout et peut vivre plus de 30 ans à la ferme?|Le cheval {cheval}|La vache;Le mouton;Le cochon|Which farm animal often sleeps standing up and can live over 30 years?|The horse|The cow;The sheep;The pig
+V|2|Combien de cordes a une guitare classique?|6|4;5;12|How many strings does a classical guitar have?|6|4;5;12
+V|2|Quel métal liquide à la température de la pièce était utilisé dans les vieux thermomètres?|Le mercure {mercure}|Le plomb;L'étain;Le zinc|Which metal, liquid at room temperature, was used in old thermometers?|Mercury|Lead;Tin;Zinc
+V|2|Quel gaz rend les boissons gazeuses pétillantes?|Le dioxyde de carbone {dioxyde de carbone,co2}|L'oxygène;L'azote;L'hélium|Which gas makes soft drinks fizzy?|Carbon dioxide {carbon dioxide,co2}|Oxygen;Nitrogen;Helium
+V|2|Quel gaz plus léger que l'air fait flotter les ballons de fête?|L'hélium {helium}|L'oxygène;Le néon;Le dioxyde de carbone|Which gas, lighter than air, makes party balloons float?|Helium|Oxygen;Neon;Carbon dioxide
+V|2|Combien de temps la lumière du Soleil met-elle, environ, pour atteindre la Terre?|8 minutes {8 minutes,8 min}|8 secondes;1 heure;1 jour|About how long does sunlight take to reach Earth?|8 minutes {8 minutes,8 min}|8 seconds;1 hour;1 day
+V|2|Combien de temps faut-il à la Lune pour faire le tour de la Terre, environ?|27 jours {27}|7 jours;365 jours;12 jours|About how long does the Moon take to orbit Earth?|27 days {27}|7 days;365 days;12 days
+V|2|Combien de touches noires compte un octave de piano, de do à do?|5|7;6;4|How many black keys are in one piano octave, from C to C?|5|7;6;4
+V|2|Quel aliment est fabriqué par les abeilles à partir du nectar des fleurs?|Le miel {miel}|La cire;La gelée;Le pollen|Which food do bees make from flower nectar?|Honey|Wax;Jelly;Pollen
+V|2|Quel légume orange est riche en bêta-carotène, bonne pour la vue?|La carotte {carotte}|Le navet;Le poivron;Le radis|Which orange vegetable is rich in beta-carotene, good for eyesight?|The carrot|The turnip;The pepper;The radish
+V|2|De quel pays vient le croissant au chocolat appelé « pain au chocolat » ou « chocolatine »?|La France {france}|La Belgique;La Suisse;L'Italie|Which country is the pain au chocolat from?|France|Belgium;Switzerland;Italy
+V|2|Dans quel pays peut-on visiter la tour penchée de Pise?|L'Italie {italie}|L'Espagne;La Grèce;La France|In which country can you visit the Leaning Tower of Pisa?|Italy|Spain;Greece;France
+V|2|Dans quelle ville se trouve la statue de la Liberté?|New York|Washington;Boston;Philadelphie|In which city is the Statue of Liberty?|New York|Washington;Boston;Philadelphia
+V|2|Quel pays a offert la statue de la Liberté aux États-Unis en 1886?|La France {france}|L'Angleterre;Le Canada;L'Espagne|Which country gave the Statue of Liberty to the United States in 1886?|France|England;Canada;Spain
+V|2|Dans quel pays se trouve Big Ben, la célèbre horloge?|Le Royaume-Uni {royaume uni,angleterre}|L'Irlande;L'Australie;Le Canada|In which country is Big Ben, the famous clock?|The United Kingdom {united kingdom,england,uk}|Ireland;Australia;Canada
+V|2|Quel pays est surnommé le « pays du Soleil levant »?|Le Japon {japon}|La Chine;La Corée du Sud;La Thaïlande|Which country is nicknamed the "Land of the Rising Sun"?|Japan|China;South Korea;Thailand
+V|2|Quel est le plus petit pays du monde?|Le Vatican {vatican}|Monaco;Saint-Marin;Le Liechtenstein|What is the smallest country in the world?|Vatican City {vatican}|Monaco;San Marino;Liechtenstein
+V|2|Quelle est la langue la plus parlée au monde comme langue maternelle?|Le mandarin {mandarin,chinois}|L'anglais;L'espagnol;L'hindi|Which language has the most native speakers in the world?|Mandarin {mandarin,chinese}|English;Spanish;Hindi
+V|2|Combien de pays compte l'Union européenne depuis le départ du Royaume-Uni?|27|25;28;30|How many countries have been in the European Union since the United Kingdom left?|27|25;28;30
+V|2|Quel inventeur a donné son nom à l'entreprise automobile Tesla?|Nikola Tesla {tesla}|Thomas Edison;Henry Ford;Elon Musk|Which inventor is the Tesla car company named after?|Nikola Tesla {tesla}|Thomas Edison;Henry Ford;Elon Musk
+V|2|Quel réseau social est connu pour ses courtes vidéos verticales et appartient à l'entreprise ByteDance?|TikTok|Instagram;Snapchat;YouTube|Which social network known for short vertical videos is owned by ByteDance?|TikTok|Instagram;Snapchat;YouTube
+V|2|Quel jeu vidéo de construction en blocs est le plus vendu de l'histoire?|Minecraft|Tetris;Roblox;Fortnite|Which block-building video game is the best-selling of all time?|Minecraft|Tetris;Roblox;Fortnite
+V|2|Quelle console de Nintendo, lancée en 2017, se joue à la télé ou en mode portable?|La Switch {switch}|La Wii;La GameCube;La DS|Which Nintendo console, launched in 2017, can be played on a TV or handheld?|The Switch {switch}|The Wii;The GameCube;The DS
+V|2|Combien de cases compte un échiquier?|64|36;81;100|How many squares are on a chessboard?|64|36;81;100
+V|2|Combien de cartes compte un jeu de cartes standard, sans les jokers?|52|48;54;56|How many cards are in a standard deck, without jokers?|52|48;54;56
+V|2|Combien de points y a-t-il au total sur un dé à six faces?|21|18;24;36|How many dots are there in total on a six-sided die?|21|18;24;36
+V|2|Dans quel jeu de société achète-t-on des rues et des gares pour faire payer un loyer?|Monopoly|Scrabble;Risk;Cluedo|In which board game do you buy streets and railroads to collect rent?|Monopoly|Scrabble;Risk;Clue
+V|2|Quel super-héros vit à Gotham City?|Batman|Superman;Spider-Man;Iron Man|Which superhero lives in Gotham City?|Batman|Superman;Spider-Man;Iron Man
+V|2|Comment s'appelle la petite fée de Peter Pan?|Fée Clochette {clochette,tinker bell}|Fée Marraine;Fée Mélusine;Fée Bleue|What is the name of Peter Pan's little fairy?|Tinker Bell {tinker bell}|The Fairy Godmother;The Blue Fairy;Silvermist
+V|2|Quel animal est Winnie, l'ourson qui adore le miel?|Un ours {ours}|Un cochon;Un tigre;Un lapin|What kind of animal is Winnie-the-Pooh?|A bear|A pig;A tiger;A rabbit
+V|2|Combien de nains accompagnent Blanche-Neige?|7|5;6;8|How many dwarfs accompany Snow White?|7|5;6;8
+V|3|Quelle est la substance la plus dure du corps humain?|L'émail des dents {email}|Le fémur;Le crâne;La kératine|What is the hardest substance in the human body?|Tooth enamel {enamel}|The femur;The skull;Keratin
+V|3|Combien de cœurs a une pieuvre?|3|1;2;8|How many hearts does an octopus have?|3|1;2;8
+V|3|Quel est le seul aliment qui ne se gâte presque jamais, même après des milliers d'années?|Le miel {miel}|Le sel;Le riz;Le sucre|Which food almost never spoils, even after thousands of years?|Honey|Salt;Rice;Sugar
+V|3|Quel animal a des empreintes digitales presque identiques à celles des humains?|Le koala {koala}|Le chimpanzé;Le panda;Le raton laveur|Which animal has fingerprints almost identical to humans'?|The koala|The chimpanzee;The panda;The raccoon
+V|3|De quelle couleur est le sang d'une pieuvre?|Bleu {bleu}|Rouge;Vert;Jaune|What colour is an octopus's blood?|Blue|Red;Green;Yellow
+V|3|Quel est l'animal le plus bruyant de la Terre, dont le cri peut s'entendre à des centaines de kilomètres sous l'eau?|Le cachalot {cachalot}|Le lion;Le loup;L'éléphant|Which animal is the loudest on Earth, heard hundreds of kilometres away underwater?|The sperm whale|The lion;The wolf;The elephant
+V|3|Combien de temps dure environ la gestation d'un éléphant?|22 mois {22}|9 mois;12 mois;36 mois|About how long is an elephant's pregnancy?|22 months {22}|9 months;12 months;36 months
+V|3|Quel est l'arbre emblème du Canada, dont la feuille est sur le drapeau?|L'érable {erable}|Le chêne;Le bouleau;Le pin|Which tree is Canada's emblem, with its leaf on the flag?|The maple|The oak;The birch;The pine
+V|3|Combien de fuseaux horaires traverse le Canada?|6|4;5;8|How many time zones does Canada span?|6|4;5;8
+V|3|Quelle ville québécoise se trouve en face d'Ottawa, de l'autre côté de la rivière?|Gatineau|Laval;Sherbrooke;Trois-Rivières|Which Québec city sits across the river from Ottawa?|Gatineau|Laval;Sherbrooke;Trois-Rivières
+V|3|Quelle province canadienne produit le plus de sirop d'érable?|Le Québec {quebec}|L'Ontario;Le Nouveau-Brunswick;La Nouvelle-Écosse|Which Canadian province produces the most maple syrup?|Québec|Ontario;New Brunswick;Nova Scotia
+V|3|Quel est le plus haut bâtiment du monde, à Dubaï?|Le Burj Khalifa {burj khalifa}|La tour CN;Le Taipei 101;L'Empire State Building|What is the world's tallest building, in Dubai?|The Burj Khalifa {burj khalifa}|The CN Tower;Taipei 101;The Empire State Building
+V|3|Dans quelle ville canadienne se trouve la tour CN?|Toronto|Montréal;Vancouver;Calgary|In which Canadian city is the CN Tower?|Toronto|Montréal;Vancouver;Calgary
+V|3|Quelle invention de Thomas Edison, en 1879, a changé les soirées partout dans le monde?|L'ampoule électrique {ampoule}|Le téléphone;La radio;Le réfrigérateur|Which 1879 invention by Thomas Edison changed evenings around the world?|The light bulb {light bulb,bulb}|The telephone;The radio;The refrigerator
+V|3|Quelle entreprise a lancé le premier iPhone, en 2007?|Apple|Samsung;Nokia;BlackBerry|Which company launched the first iPhone, in 2007?|Apple|Samsung;Nokia;BlackBerry
+V|3|Quelle entreprise canadienne de Waterloo a fabriqué les célèbres téléphones à clavier BlackBerry?|Research In Motion (RIM) {research in motion,rim}|Nortel;Bombardier;Shopify|Which Canadian company from Waterloo made the famous BlackBerry keyboard phones?|Research In Motion (RIM) {research in motion,rim}|Nortel;Bombardier;Shopify
+V|3|Quelle plateforme de commerce en ligne a été fondée à Ottawa en 2006?|Shopify|Amazon;eBay;Etsy|Which online commerce platform was founded in Ottawa in 2006?|Shopify|Amazon;eBay;Etsy
+V|3|Quel est le nom du cirque québécois fondé à Baie-Saint-Paul en 1984 et connu dans le monde entier?|Le Cirque du Soleil {cirque du soleil}|Le Cirque Éloize;Les 7 doigts de la main;Le Cirque Pinder|What is the name of the Québec circus founded in Baie-Saint-Paul in 1984 and known worldwide?|Cirque du Soleil {cirque du soleil}|Cirque Éloize;The 7 Fingers;Cirque Pinder
+V|3|Quelle chanteuse québécoise a interprété « Pour que tu m'aimes encore »?|Céline Dion {celine dion,dion}|Ginette Reno;Isabelle Boulay;Lara Fabian|Which Québec singer performed "Pour que tu m'aimes encore"?|Céline Dion {celine dion,dion}|Ginette Reno;Isabelle Boulay;Lara Fabian
+V|3|Quel chanteur canadien, découvert sur YouTube, a chanté « Baby » en 2010?|Justin Bieber {bieber}|Shawn Mendes;The Weeknd;Drake|Which Canadian singer, discovered on YouTube, sang "Baby" in 2010?|Justin Bieber {bieber}|Shawn Mendes;The Weeknd;Drake
+V|3|Quel rappeur torontois a nommé un album « Views », avec la tour CN sur la pochette?|Drake|The Weeknd;Tory Lanez;Kendrick Lamar|Which Toronto rapper named an album "Views", with the CN Tower on the cover?|Drake|The Weeknd;Tory Lanez;Kendrick Lamar
+V|3|Quelle chanteuse américaine a fait une tournée record appelée « The Eras Tour »?|Taylor Swift {swift}|Beyoncé;Ariana Grande;Lady Gaga|Which American singer did a record-breaking tour called "The Eras Tour"?|Taylor Swift {swift}|Beyoncé;Ariana Grande;Lady Gaga
+V|3|Dans la série de livres et de films, à quelle maison de Poudlard appartient Harry Potter?|Gryffondor {gryffondor,gryffindor}|Serpentard;Poufsouffle;Serdaigle|In the books and films, which Hogwarts house does Harry Potter belong to?|Gryffindor|Slytherin;Hufflepuff;Ravenclaw
+V|3|Quel est le nom du royaume de la reine Elsa dans « La Reine des neiges »?|Arendelle|Corona;Agrabah;DunBroch|What is the name of Queen Elsa's kingdom in "Frozen"?|Arendelle|Corona;Agrabah;DunBroch
+V|3|Quel est le prénom du jeune garçon qui ne voulait pas grandir et vivait au Pays imaginaire?|Peter Pan {peter}|Pinocchio;Oliver;Tom Pouce|What is the name of the boy who never wanted to grow up and lived in Neverland?|Peter Pan {peter}|Pinocchio;Oliver;Tom Thumb
+V|3|Quelle unité mesure la quantité d'énergie dans les aliments, sur les étiquettes?|La calorie {calorie}|Le gramme;Le watt;Le litre|Which unit on food labels measures the amount of energy in food?|The calorie|The gram;The watt;The litre
+V|3|Combien de grammes y a-t-il dans un kilogramme?|1 000 {1000,1 000}|100;10;10 000|How many grams are in a kilogram?|1,000 {1000,1 000}|100;10;10,000
+V|3|Combien de millilitres y a-t-il dans un litre?|1 000 {1000,1 000}|100;10;500|How many millilitres are in a litre?|1,000 {1000,1 000}|100;10;500
+V|3|Quel nombre romain vaut 1 000?|M|C;D;L|Which Roman numeral equals 1,000?|M|C;D;L
+V|3|Quelle est la somme des angles d'un hexagone régulier?|720°|540°;360°;1 080°|What is the sum of the interior angles of a regular hexagon?|720°|540°;360°;1,080°
+V|3|Quel est le résultat de 7 × 8 + 4?|60|56;64;72|What is 7 × 8 + 4?|60|56;64;72
+V|3|Si on lance une pièce de monnaie, quelle est la probabilité d'obtenir pile?|Une chance sur deux (50 %) {une chance sur deux,50,1 2}|Une chance sur trois;Une chance sur quatre;Une chance sur dix|If you flip a coin, what is the probability of getting heads?|One in two (50%) {one in two,50,1 2}|One in three;One in four;One in ten
+V|3|Quel est le nombre suivant : 2, 4, 8, 16, …?|32|24;30;64|What number comes next: 2, 4, 8, 16, …?|32|24;30;64
+V|3|Combien de faces a un cube?|6|4;8;12|How many faces does a cube have?|6|4;8;12
+V|3|Combien d'arêtes a un cube?|12|8;6;24|How many edges does a cube have?|12|8;6;24
+V|3|Quel organe du corps humain consomme environ 20 % de notre énergie, même au repos?|Le cerveau {cerveau}|Le cœur;Le foie;Les muscles|Which organ uses about 20% of our energy, even at rest?|The brain|The heart;The liver;The muscles
+V|3|Combien de temps environ un adulte doit-il dormir par nuit, selon les recommandations?|7 à 9 heures {7 a 9,7,8,9}|4 à 5 heures;11 à 12 heures;5 à 6 heures|About how much sleep should an adult get per night, according to health guidelines?|7 to 9 hours {7 to 9,7,8,9}|4 to 5 hours;11 to 12 hours;5 to 6 hours
+V|3|Quel est le groupe sanguin le plus fréquent au Canada?|O positif {o positif,o+}|A négatif;AB positif;B négatif|What is the most common blood type in Canada?|O positive {o positive,o+}|A negative;AB positive;B negative
+V|3|Quel est le principal ingrédient du guacamole?|L'avocat {avocat}|La tomate;Le concombre;Le poivron vert|What is the main ingredient in guacamole?|Avocado|Tomato;Cucumber;Green pepper
+V|3|Quel pays est le plus grand producteur de café au monde?|Le Brésil {bresil}|La Colombie;L'Éthiopie;Le Vietnam|Which country is the world's largest coffee producer?|Brazil|Colombia;Ethiopia;Vietnam
+V|3|De quelle plante obtient-on le chocolat?|Le cacaoyer (cacao) {cacao}|Le caféier;Le vanillier;La canne à sucre|From which plant do we get chocolate?|The cacao tree {cacao,cocoa}|The coffee plant;The vanilla orchid;Sugar cane
+V|3|Quelle épice donne au cari sa couleur jaune?|Le curcuma {curcuma}|Le safran;Le paprika;Le cumin|Which spice gives curry its yellow colour?|Turmeric|Saffron;Paprika;Cumin
+V|3|Quel animal est le plus rapide dans les airs, en piqué?|Le faucon pèlerin {faucon pelerin,faucon}|L'aigle royal;Le martinet;L'albatros|Which animal is fastest in the air, in a dive?|The peregrine falcon {peregrine falcon,falcon}|The golden eagle;The swift;The albatross
+V|3|Combien de joueurs au total sont sur un terrain de soccer au coup d'envoi?|22|20;24;18|How many players in total are on a soccer field at kickoff?|22|20;24;18
