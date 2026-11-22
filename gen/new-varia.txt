@@ -14,7 +14,7 @@ V|1|Quel instrument sert à mesurer la température?|Le thermomètre {thermometr
 V|1|Quel animal construit des toiles pour attraper ses proies?|L'araignée {araignee}|La fourmi;Le scarabée;La chenille|Which animal builds webs to catch its prey?|The spider|The ant;The beetle;The caterpillar
 V|1|Quelle saison commence vers le 21 décembre dans l'hémisphère Nord?|L'hiver {hiver}|L'automne;Le printemps;L'été|Which season begins around December 21 in the Northern Hemisphere?|Winter|Fall;Spring;Summer
 V|1|Quel est le contraire de « chaud »?|Froid {froid}|Tiède;Brûlant;Humide|What is the opposite of "hot"?|Cold|Warm;Burning;Humid
-V|2|Quel est l'animal terrestre le plus lent, qui passe sa vie suspendu aux arbres?|Le paresseux {paresseux}|La tortue;L'escargot;Le koala|Which slow mammal spends its life hanging from trees in South America?|The sloth|The turtle;The snail;The koala
+V|2|Quel mammifère très lent passe presque toute sa vie suspendu aux arbres en Amérique du Sud?|Le paresseux {paresseux}|La tortue;L'escargot;Le koala|Which slow mammal spends its life hanging from trees in South America?|The sloth|The turtle;The snail;The koala
 V|2|Quel animal marin n'a ni cerveau ni cœur?|La méduse {meduse}|Le requin;Le dauphin;Le crabe|Which sea creature has neither a brain nor a heart?|The jellyfish|The shark;The dolphin;The crab
 V|2|Quel oiseau est capable de voler à reculons?|Le colibri {colibri,oiseau mouche}|Le moineau;Le pic-bois;L'hirondelle|Which bird can fly backward?|The hummingbird|The sparrow;The woodpecker;The swallow
 V|2|Quel mammifère est le seul capable de vraiment voler?|La chauve-souris {chauve souris}|L'écureuil volant;Le colugo;Le phalanger|Which mammal is the only one truly able to fly?|The bat|The flying squirrel;The colugo;The sugar glider
