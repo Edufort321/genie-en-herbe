@@ -485,6 +485,7 @@ function duelSetup(){
     <label>Nombre de questions</label><div class="seg" style="margin-top:6px">${[10,15,20].map(l=>`<button type="button" data-dl="${l}" class="${dl===l?'on':''}">${l}</button>`).join('')}</div>
     <label>Réponse</label><div class="seg" style="margin-top:6px"><button type="button" data-dv="1" class="${voc?'on':''}" ${SR?'':'disabled'}>Au micro</button><button type="button" data-dv="0" class="${voc?'':'on'}">Choix A B C D</button></div>
     ${SR?'':'<small>Ce navigateur ne permet pas la reconnaissance vocale : réponses par choix.</small>'}
+    <small>Attention : buzzer avant la fin de la lecture et se tromper coûte la moitié des points de la question.</small>
     <button class="btn pri go" type="submit">Lancer le duel</button>
   </form><small>${n} questions disponibles avec tes filtres actuels.</small><div class="row" style="justify-content:center"><button class="btn ghost" data-go="home">Retour</button></div></div>`;
   $('#df').addEventListener('click',e=>{const b=e.target.closest('button[type=button]');if(!b)return;
@@ -502,7 +503,7 @@ function duelSetup(){
 }
 function dStart(){
   dClear();const q=D.deck[D.i];
-  Object.assign(D,{ci:0,phase:'read',who:null,bad:[],tried:[false,false],heard:'',ok:null,ch:choicesFor(q),deadline:Infinity,total:1});
+  Object.assign(D,{ci:0,phase:'read',who:null,bad:[],tried:[false,false],heard:'',ok:null,ch:choicesFor(q),deadline:Infinity,total:1,reading:false,early:false,pen:null});
   dRender();later(()=>dRead(),D.i?300:1700);
   D.iv=setInterval(dTick,200);
 }
@@ -510,7 +511,8 @@ const dText=q=>q.clues?q.clues[D.ci]:q.q;
 function dRead(){
   const q=D.deck[D.i];if(D.phase!=='read')return;
   const t=dText(q);D.deadline=Date.now()+t.length*75+12000;D.total=D.deadline-Date.now();
-  say(t,()=>{if(D&&D.phase==='read'){D.deadline=Date.now()+(q.clues&&D.ci<q.clues.length-1?6000:12000);D.total=D.deadline-Date.now()}});
+  const me=D,mi=D.i,mc=D.ci;D.reading=true; // lecture en cours : buzzer maintenant = interruption
+  say(t,()=>{if(D===me&&D.i===mi&&D.ci===mc)D.reading=false;if(D&&D.phase==='read'){D.deadline=Date.now()+(q.clues&&D.ci<q.clues.length-1?6000:12000);D.total=D.deadline-Date.now()}});
 }
 function dTick(){
   if(!D)return;const left=D.deadline-Date.now(),bar=$('#dbar');
@@ -521,7 +523,7 @@ function dTick(){
 }
 function dBuzz(k){
   if(!D||D.phase!=='read'||D.tried[k])return;
-  speechSynthesis.cancel();if(!D.vocal)beep();navigator.vibrate&&navigator.vibrate(90);
+  D.early=D.reading;D.reading=false;speechSynthesis.cancel();if(!D.vocal)beep();navigator.vibrate&&navigator.vibrate(90);
   Object.assign(D,{phase:'ans',who:k,heard:'',alts:[],lock:Date.now()+600});D.tried[k]=true;D.deadline=Date.now()+(D.vocal?10000:10000);D.total=D.deadline-Date.now();
   dRender();if(D.vocal)dListen(k);
 }
@@ -567,21 +569,25 @@ function dJudge(k,vals){
   D.heard=vals[0]||'';
   if(ok){const pts=ptsOf(q,D.ci);D.p[k].s+=pts;Object.assign(D,{phase:'show',ok:k,gain:pts});beep(1320,.12);later(()=>beep(1760,.15),130);dRender();say('Bonne réponse ! '+ans);later(dNext,3200);return}
   beep(200,.35);navigator.vibrate&&navigator.vibrate([60,60,60]);
-  if(!D.tried[1-k]){Object.assign(D,{phase:'read',who:null,miss:k});D.deadline=Date.now()+8000;D.total=8000;dRender();say('Non. Réplique pour '+D.p[1-k].n)}
-  else dReveal();
+  // pénalité : mauvaise réponse après avoir buzzé avant la fin de la lecture de la question
+  let pen=0;if(D.early){pen=Math.ceil(ptsOf(q,D.ci)/2);D.p[k].s-=pen;D.pen={k,v:pen}}D.early=false;
+  if(!D.tried[1-k]){Object.assign(D,{phase:'read',who:null,miss:k});D.deadline=Date.now()+8000;D.total=8000;dRender();say(pen?'Interruption ratée : moins '+pen+' points. Réplique pour '+D.p[1-k].n:'Non. Réplique pour '+D.p[1-k].n)}
+  else{if(pen)say('Interruption ratée : moins '+pen+' points.');dReveal(!!pen)}
 }
-function dReveal(){
-  if(!D)return;Object.assign(D,{phase:'show',ok:null});dRender();const a=answerOf(D.deck[D.i]);say('La réponse était : '+a);later(dNext,3600);
+function dReveal(wait){
+  if(!D)return;Object.assign(D,{phase:'show',ok:null});dRender();const a=answerOf(D.deck[D.i]);
+  if(wait)later(()=>say('La réponse était : '+a),2600);else say('La réponse était : '+a);later(dNext,wait?6000:3600);
 }
 function dNext(){if(!D)return;dClear();D.done=(D.done||0)+ptsOf(D.deck[D.i],0);D.i++;D.i>=D.deck.length?dEnd():dStart()}
 function dHalf(k){
   const q=D.deck[D.i],me=D.p[k],ans=answerOf(q);let z;
+  const pn=D.pen&&D.pen.k===k?`<small class="pen">Interruption : −${D.pen.v} pts</small>`:'';
   if(D.phase==='ans'&&D.who===k){
     z=D.vocal?`<div class="state talk"><div class="mic"></div><div id="mst${k}">Parle maintenant !</div><div class="heard" id="heard${k}">${D.heard?'« '+esc(D.heard)+' »':''}</div><div class="row" style="margin-top:4px;justify-content:center"><button class="btn ghost" data-act="dmic" data-k="${k}">Relancer le micro</button><button class="btn ghost" data-act="dchoix">Choix A B C D</button></div></div>`
       :`<div class="choices">${D.ch.map((c,i)=>`<button class="choice" data-act="dpick" data-k="${k}" data-i="${i}"><b>${'ABCD'[i]}</b><span>${esc(c)}</span></button>`).join('')}</div>`;
   }else if(D.phase==='ans')z=`<div class="state">${esc(D.p[D.who].n)} répond…</div>`;
-  else if(D.phase==='show')z=`<div class="state ${D.ok===k?'win':D.ok===null?'':'lose'}">${D.ok!=null?avImg(D.p[D.ok].av,'wav'):''}<small>${D.ok===k?'Bonne réponse !':D.ok===null?'Personne':esc(D.p[D.ok].n)+' a eu le point'}</small><div class="big2">${esc(ans)}</div>${D.heard&&D.ok!==k&&D.who===k?`<small>Tu as dit « ${esc(D.heard)} »</small>`:''}</div>`;
-  else if(D.tried[k])z=`<div class="state lose">Raté ! ${D.miss===k?esc(D.heard?'« '+D.heard+' »':''):''}<small>Réplique pour ${esc(D.p[1-k].n)}</small></div>`;
+  else if(D.phase==='show')z=`<div class="state ${D.ok===k?'win':D.ok===null?'':'lose'}">${D.ok!=null?avImg(D.p[D.ok].av,'wav'):''}<small>${D.ok===k?'Bonne réponse !':D.ok===null?'Personne':esc(D.p[D.ok].n)+' a eu le point'}</small><div class="big2">${esc(ans)}</div>${D.heard&&D.ok!==k&&D.who===k?`<small>Tu as dit « ${esc(D.heard)} »</small>`:''}${pn}</div>`;
+  else if(D.tried[k])z=`<div class="state lose">Raté ! ${D.miss===k?esc(D.heard?'« '+D.heard+' »':''):''}${pn}<small>Réplique pour ${esc(D.p[1-k].n)}</small></div>`;
   else if(!D.vocal)z=`<div class="fast">${D.tried[1-k]?'<div class="rep">RÉPLIQUE !</div>':''}${D.ch.map((c,i)=>`<button class="fbtn" data-dfast="${k}" data-i="${i}" ${D.bad.includes(i)?'disabled':''}><b>${'ABCD'[i]}</b><span>${esc(c)}</span></button>`).join('')}</div>`;
   else z=`<button class="buzz" data-buzz="${k}">${D.tried[1-k]?'RÉPLIQUE !':'BUZZ'}</button>`;
   return `<div class="half p${k} ${k===1?'flip':''}"><div class="hd"><span class="hdn">${avImg(me.av,'hav')}${esc(me.n)}</span><b>${pct(me.s,D.done||0)} %</b></div>
@@ -600,7 +606,7 @@ function dEnd(){
 }
 function dFast(k,i){
   if(!D||D.phase!=='read'||D.tried[k]||D.bad.includes(i))return;
-  speechSynthesis.cancel();navigator.vibrate&&navigator.vibrate(60);
+  D.early=D.reading;D.reading=false;speechSynthesis.cancel();navigator.vibrate&&navigator.vibrate(60);
   Object.assign(D,{phase:'ans',who:k,heard:''});D.tried[k]=true;
   const v=D.ch[i];if(v!==answerOf(D.deck[D.i]))D.bad.push(i);dJudge(k,[v]);
 }
