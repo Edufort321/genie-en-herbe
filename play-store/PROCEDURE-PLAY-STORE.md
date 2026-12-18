@@ -100,7 +100,7 @@ Dans Play Console : Croissance → Présence sur le Play Store → Fiche princip
 ### Français (fr-CA)
 - **Nom (30 car. max)** : Genia – Quiz et culture G
 - **Description courte (80 car. max)** :
-  `Plus de 850 questions : culture G, sports, politique. Examens et défis en ligne.`
+  `Plus de 950 questions : culture G, sports, politique. Examens et défis en ligne.`
 - **Description complète** :
 
 ```
@@ -109,7 +109,7 @@ Deviens imbattable au quiz !
 Genia t'aide à réviser la culture générale du secondaire de façon rapide et motivante. Application bilingue français et anglais.
 
 CULTURE GÉNÉRALE
-• Plus de 850 questions originales en 17 catégories : actualité 2025-2026, politique et institutions (municipal, provincial, fédéral, international), sports (hockey, tennis, golf, soccer…), Québec et Canada, sciences, histoire, géographie, musique, arts, cinéma, langue, technologies, varia et plus
+• Plus de 950 questions originales en 17 catégories : actualité 2025-2026, politique et institutions (municipal, provincial, fédéral, international), sports (hockey, tennis, golf, soccer…), Québec et Canada, sciences, histoire, géographie, musique, arts, cinéma, langue, technologies, varia et plus
 • 3 niveaux : facile, moyen, difficile
 • 4 choix de réponses crédibles pour chaque question
 
@@ -141,7 +141,7 @@ Sans publicité, sans compte, sans achat. Ton profil reste sur ton téléphone.
 ### English (en-US)
 - **Title (30 chars max)**: Genia – Trivia & Quiz
 - **Short description (80 chars max)**:
-  `850+ questions: trivia, sports, politics. Exams and online challenges.`
+  `950+ questions: trivia, sports, politics. Exams and online challenges.`
 - **Full description**:
 
 ```
@@ -150,7 +150,7 @@ Become unbeatable at quiz games!
 Genia helps you study general knowledge in a fast and motivating way. The app is bilingual, English and French.
 
 GENERAL KNOWLEDGE
-• 850+ original questions in 17 categories: 2025-2026 current events, politics and government (municipal, provincial, federal, world), sports (hockey, tennis, golf, soccer…), Canada and Québec, science, history, geography, music, arts, movies, language, technology, a trivia mix and more
+• 950+ original questions in 17 categories: 2025-2026 current events, politics and government (municipal, provincial, federal, world), sports (hockey, tennis, golf, soccer…), Canada and Québec, science, history, geography, music, arts, movies, language, technology, a trivia mix and more
 • 3 levels: easy, medium, hard
 • 4 believable answer choices for every question
 
